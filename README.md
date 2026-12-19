@@ -28,7 +28,7 @@ else in separate tables, newest posting first**, with location, visa situation a
 
 ## Current openings — 4503 listings
 
-Last updated **2026-12-19 04:02 UTC** · 742 FAANG+ · 3761 other · sorted newest → oldest.
+Last updated **2026-12-19 10:28 UTC** · 742 FAANG+ · 3761 other · sorted newest → oldest.
 
 Active filters: `SEASONS=2027`, `REGIONS=all`, `CATEGORIES=any`, `EXCLUDE_SPONSORSHIP=no-sponsorship,citizens-only`
 
@@ -215,6 +215,7 @@ _+592 older listings not shown (raise `README_MAX_ROWS` to include them)._
 | 2026-12-19 (today) | Roche | [Global Technical Support & AI Intern](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Sant-Cugat-del-Valls/Global-Customer-Support-Intern_202612-132437) | Sant Cugat del Vallès, Spain | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 | 2026-12-19 (today) | Roche | [Intern in AI for Genomics and Drug Safety - Basel - 10-12 Months](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Intern-in-AI-for-Genomics-and-Drug-Safety--Basel--10-12-Months-_202612-132275) | Basel, Switzerland | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 | 2026-12-19 (today) | Santen | [Global Product Supply Finance & Data Analytics Intern](https://jobs.smartrecruiters.com/Santen/744000167823369-global-product-supply-finance-data-analytics-intern?oga=true) | Geneva, Switzerland | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
+| 2026-12-19 (today) | Schonfeld | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) | Greenwich, CT | 🇺🇸 US | ❔ US F-1/CPT likely | $106/hr | speedy/US |
 | 2026-12-19 (today) | Talan | [Stage Data Engineer F/H](https://jobs.smartrecruiters.com/Talan/744000167832162-stage-data-engineer-f-h?oga=true) | Lyon, France | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 | 2026-12-19 (today) | TechInsights | [Junior Data Analyst Co-op - Winter 2027](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | Ottawa, Canada | 🌍 Other | ❔ Not stated | — | speedy/AI |
 | 2026-12-19 (today) | Tencent | [Data Science Intern](https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/Singapore-CapitaSky/Data-Science-Intern_R108312) | — | 🌍 Other | ❔ Not stated | — | speedy/AI |
@@ -252,6 +253,7 @@ _+592 older listings not shown (raise `README_MAX_ROWS` to include them)._
 | 2026-12-18 (1d) | Dell | [AI Engineering Undergraduate Intern](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D11245) | Singapore | 🌍 Other | ❔ Not stated | — | speedy/AI |
 | 2026-12-18 (1d) | DensityAI | [Technical Intern](https://go.vansh.nyc/25u?s=y) | Mountain View, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-18 (1d) | Disney | [AI Software Engineering Intern](https://go.vansh.nyc/24Y?s=y) | Orlando, FL | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
+| 2026-12-18 (1d) | Disney | [Site Reliability Engineering Intern](https://go.vansh.nyc/25T?s=y) | Orlando, FL | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-18 (1d) | Eaton | [Software Engineering Intern, Research and Development Engineering](https://go.vansh.nyc/257?s=y) | Burlington, Canada | 🌍 Other | ❔ Not stated | — | vansh |
 | 2026-12-18 (1d) | Forward Networks | [UI Engineer Intern](https://go.vansh.nyc/25K?s=y) | Santa Clara, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-18 (1d) | G-Research | [Architecture and Innovation Software Engineering Internship](https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891) | London, United Kingdom | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/INTL |
@@ -343,8 +345,6 @@ _+592 older listings not shown (raise `README_MAX_ROWS` to include them)._
 | 2026-12-17 (2d) | Morningstar | [Data Analyst Intern](https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Madrid/Data-Analyst-Intern_REQ-059448) | Madrid, Spain | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 | 2026-12-17 (2d) | Motorola Solutions | [Intern Frontend Developer](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621) | Kraków, Poland | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/INTL |
 | 2026-12-17 (2d) | Neptune Medical | [FPGA & Embedded Vision Engineer Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005) | Burlingame, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | speedy/US |
-| 2026-12-17 (2d) | Nightwing | [Software Developer Intern/Coop](https://nwis.wd12.myworkdayjobs.com/en-US/nw/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) | Huntsville, AL | 🇺🇸 US | ❔ US F-1/CPT likely | — | speedy/US |
-| 2026-12-17 (2d) | Nokia | [Bell Labs AI-RAN Systems Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) | United States | 🇺🇸 US | ❔ US F-1/CPT likely | — | engine |
 
 _+3611 older listings not shown (raise `README_MAX_ROWS` to include them)._
 
