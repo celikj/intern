@@ -28,17 +28,18 @@ else in separate tables, newest posting first**, with location, visa situation a
 
 ## Current openings — 4528 listings
 
-Last updated **2026-12-22 05:44 UTC** · 742 FAANG+ · 3786 other · sorted newest → oldest.
+Last updated **2026-12-22 17:24 UTC** · 743 FAANG+ · 3785 other · sorted newest → oldest.
 
 Active filters: `SEASONS=2027`, `REGIONS=all`, `CATEGORIES=any`, `EXCLUDE_SPONSORSHIP=no-sponsorship,citizens-only`
 
 **Visa column:** what the *source* claims, not legal advice. 🛂 = explicitly no sponsorship, 🇺🇸 = citizens/permanent residents only, ❔ = not stated — for US postings that usually still means enrolment at a US school (F-1/CPT), and for EU/UK postings the local right to work.
 
-### 🔥 FAANG+ (742)
+### 🔥 FAANG+ (743)
 
 | Posted | Company | Role | Location | Region | Visa situation | Salary | Source |
 |---|---|---|---|---|---|---|---|
 | 2026-12-22 (today) | eBay | [Intern SWE - Hadoop Platform](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Dublin/Intern-SWE--Hadoop-Platform_R0077963) | Dublin, Ireland | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/INTL |
+| 2026-12-20 (2d) | NVIDIA | [Treasury Accounting AI Solution Engineer Intern](https://go.vansh.nyc/27s?s=y) | Santa Clara, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-20 (2d) | Siemens Digital Industries Soft… | [Strategic Student Program AI Software Development Intern](https://go.vansh.nyc/26x?s=y) | Mason, OH | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-20 (2d) | Siemens Digital Industries Soft… | [Strategic Student Program Infrastructure Security Software Engineerin…](https://go.vansh.nyc/26y?s=y) | Huntsville, AL | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-20 (2d) | Siemens Digital Industries Soft… | [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26v?s=y) | Mason, OH | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
@@ -187,21 +188,22 @@ Active filters: `SEASONS=2027`, `REGIONS=all`, `CATEGORIES=any`, `EXCLUDE_SPONSO
 | 2026-12-03 (19d) | Amazon | [Software Engineering Intern](https://go.vansh.nyc/1Sa?s=y) | San Francisco, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-03 (19d) | NVIDIA | [Deep Learning Applied Research Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214) | Toronto, Canada | 🌍 Other | ❔ Not stated | — | speedy/AI |
 | 2026-12-03 (19d) | NVIDIA | [Developer Technology Intern - AI SoC Performance - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) | Würselen, Germany | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/INTL |
-| 2026-12-03 (19d) | NVIDIA | [Research Scientist Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742) | Zürich, Switzerland | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 
-_+592 older listings not shown (raise `README_MAX_ROWS` to include them)._
+_+593 older listings not shown (raise `README_MAX_ROWS` to include them)._
 
-### 🆕 Other companies (3786)
+### 🆕 Other companies (3785)
 
 | Posted | Company | Role | Location | Region | Visa situation | Salary | Source |
 |---|---|---|---|---|---|---|---|
 | 2026-12-22 (today) | Bosch | [Bosch HcP - Internship AI Deployment & Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164--bosch-hcp-internship-ai-deployment-quality-digitalization-intern?oga=true) | Đồng Nai, Vietnam | 🌍 Other | ❔ Not stated | — | speedy/AI |
+| 2026-12-22 (today) | Bosch | [Software Engineer Intern, Agentic AI Platform](https://go.vansh.nyc/27t?s=y) | Sunnyvale, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-22 (today) | CME Group | [Quant Risk Development Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Quant-Risk-Development-Intern_35160) | Bengaluru, India | 🌍 Other | ❔ Not stated | — | speedy/AI |
 | 2026-12-22 (today) | Endava | [Software Developer Intern - C++](https://jobs.smartrecruiters.com/Endava/744000168170694-software-developer-intern-c-?oga=true) | Ho Chi Minh City, Vietnam | 🌍 Other | ❔ Not stated | — | speedy/INTL |
 | 2026-12-22 (today) | ING | [Internship - Mechanical Engineering - AI-Ready Data Centre Cooling](https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/WP-Rotterdam---Wilgenplas/Internship---Mechanical-Engineering---AI-Ready-Data-Centre-Cooling_REQ-10126523) | Rotterdam, The Netherlands | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 | 2026-12-22 (today) | Red Bull | [Internship AI Product Engineering](https://jobs.smartrecruiters.com/RedBull/744000168171900-internship-ai-product-engineering?oga=true) | Salzburg, Austria | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 | 2026-12-22 (today) | Signify | [Digitalization - Data & AI Intern - Quality & Operations](https://lighting.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Valladolid/Digitalization--Data---AI-Intern---Quality---Operations_367255) | — | 🌍 Other | ❔ Not stated | — | speedy/AI |
 | 2026-12-22 (today) | SPAICE | [Computer Vision Intern - Summer 2027](https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b) | London, United Kingdom | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
+| 2026-12-22 (today) | Stantec | [Transportation Planning Intern/Co-op - Infrastructure (Summer 2027)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441) | Boston, MA, United States | 🇺🇸 US | ❔ US F-1/CPT likely | — | engine |
 | 2026-12-21 (1d) | 7-Eleven | [Data Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/en-US/careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281) | — | 🌍 Other | ❔ Not stated | — | speedy/AI |
 | 2026-12-21 (1d) | Acima | [Cybersecurity Intern](https://go.vansh.nyc/26J?s=y) | Plano, TX | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-21 (1d) | Acuity | [Data & Business Analyst Intern](https://go.vansh.nyc/27e?s=y) | Atlanta, GA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
@@ -212,10 +214,11 @@ _+592 older listings not shown (raise `README_MAX_ROWS` to include them)._
 | 2026-12-21 (1d) | Echo Neurotechnologies | [Machine Learning Intern](https://go.vansh.nyc/27b?s=y) | San Francisco, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-21 (1d) | Henry Ford Health | [College Data Analytics Intern](https://go.vansh.nyc/26X?s=y) | Troy, MI | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-21 (1d) | Henry Ford Health | [Data Analytics Intern](https://go.vansh.nyc/26P?s=y) | Troy, MI | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
-| 2026-12-21 (1d) | ManTech | [C/C++ Developer Intern](https://go.vansh.nyc/27c?s=y) | Lexington Park, MD | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
+| 2026-12-21 (1d) | Kodiak Robotics | [Software Intern](https://go.vansh.nyc/27p?s=y) | Mountain View, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-21 (1d) | Motional | [Engineer Intern, Infrastructure, Data Foundry](https://go.vansh.nyc/26E?s=y) | Pittsburgh, PA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-21 (1d) | Motional | [Engineer Intern, Infrastructure, Onboard Operating System](https://go.vansh.nyc/26O?s=y) | Boston, MA / Pittsburgh, PA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-21 (1d) | New Western Acquisitions | [Software Development Intern](https://go.vansh.nyc/26M?s=y) | Irving, TX | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
+| 2026-12-21 (1d) | PNC Financial Services | [Technology Undergraduate Intern](https://go.vansh.nyc/27r?s=y) | 6 locationsCleveland, OH / Birmingham,… | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | vansh |
 | 2026-12-21 (1d) | Port Authority NY NJ | [Business & Data Analytics Intern](https://go.vansh.nyc/26U?s=y) | New York, NY | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-21 (1d) | PURIS | [Software Engineer Intern](https://go.vansh.nyc/26N?s=y) | Minneapolis, MN | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-21 (1d) | Riddell | [AI and Automation Intern](https://go.vansh.nyc/27f?s=y) | Irving, TX | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
@@ -259,7 +262,7 @@ _+592 older listings not shown (raise `README_MAX_ROWS` to include them)._
 | 2026-12-19 (3d) | Gerresheimer | [Werkstudent Backend-Entwicklung - m/w/d - Digital Manufacturing & IIoT](https://jobs.smartrecruiters.com/Gerresheimer/744000167860986-werkstudent-backend-entwicklung-m-w-d-digital-manufacturing-iiot?oga=true) | Pfreimd, Germany | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/INTL |
 | 2026-12-19 (3d) | Hitachi | [Stagiaire développement mobile Android / C++ H/F](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Brtigny-Sur-Orge-le-de-France-France/Stagiaire-dveloppement-mobile-Android---C---H-F_R0153823) | Brétigny-sur-Orge, France | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/INTL |
 | 2026-12-19 (3d) | HSBC | [Data Engineering Intern](https://portal.careers.hsbc.com/careers/job/563774612857500) | Xi’an, China | 🌍 Other | ❔ Not stated | — | speedy/AI |
-| 2026-12-19 (3d) | Indiana Department of Correction | [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s?s=y) | Indianapolis, IN | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
+| 2026-12-19 (3d) | Indiana Department of Health | [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s?s=y) | Indianapolis, IN | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-19 (3d) | Infobip | [Software Engineering Intern - Rijeka](https://infobip.wd3.myworkdayjobs.com/en-US/infobipcareers/job/Rijeka-Croatia/Software-Engineering-Intern---Rijeka_JR105167) | Rijeka, Croatia | 🌍 Other | ❔ Not stated | — | speedy/INTL |
 | 2026-12-19 (3d) | ING | [MSc Internship Financial Markets - Quantitative Analytics](https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/TRC-Amsterdam---Treasury-Center/MSc-Internship-Financial-Markets---Quantitative-Analytics_REQ-10126414) | Torreón, Mexico +1 | 🌍 Other | ❔ Not stated | — | speedy/AI |
 | 2026-12-19 (3d) | Investure | [Software Engineer Intern Summer 2027](https://investure.bamboohr.com/careers/87) | Charlottesville, VA | 🇺🇸 US | ❔ US F-1/CPT likely | — | speedy/US |
@@ -342,11 +345,8 @@ _+592 older listings not shown (raise `README_MAX_ROWS` to include them)._
 | 2026-12-18 (4d) | HP | [Data Analytics & Automation Intern](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-1) | Sant Cugat del Vallès, Spain | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 | 2026-12-18 (4d) | Intuitive | [Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000167742699-software-engineering-intern?oga=true) | Sunnyvale, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | speedy/US |
 | 2026-12-18 (4d) | Keysight Technologies | [R&D Software Engineering - Intern](https://careers-keysight.icims.com/jobs/63801/job) | Santa Rosa, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | speedy/US |
-| 2026-12-18 (4d) | Kira | [AI Research Engineering Intern (Summer '27)](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e) | New York | 🇺🇸 US | ❔ US F-1/CPT likely | — | engine |
-| 2026-12-18 (4d) | Man Group | [2027 Systematic Quant Researcher Internship - 6-Month Off-Cycle](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) | London, United Kingdom | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
-| 2026-12-18 (4d) | Motorola Solutions | [2027 Software Engineering Summer Internship](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125) | Plantation, FL | 🇺🇸 US | ❔ US F-1/CPT likely | — | speedy/US |
 
-_+3636 older listings not shown (raise `README_MAX_ROWS` to include them)._
+_+3635 older listings not shown (raise `README_MAX_ROWS` to include them)._
 
 <!-- LISTINGS:END -->
 
