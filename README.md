@@ -28,7 +28,7 @@ else in separate tables, newest posting first**, with location, visa situation a
 
 ## Current openings — 4555 listings
 
-Last updated **2026-12-25 04:55 UTC** · 746 FAANG+ · 3809 other · sorted newest → oldest.
+Last updated **2026-12-25 11:57 UTC** · 746 FAANG+ · 3809 other · sorted newest → oldest.
 
 Active filters: `SEASONS=2027`, `REGIONS=all`, `CATEGORIES=any`, `EXCLUDE_SPONSORSHIP=no-sponsorship,citizens-only`
 
@@ -221,6 +221,7 @@ _+596 older listings not shown (raise `README_MAX_ROWS` to include them)._
 | 2026-12-24 (1d) | Engineering Ingegneria Informat… | [Data Analyst & Reporting Analyst Intern](https://eng.wd3.myworkdayjobs.com/en-US/externalcareers/job/Roma--Ple-Agricoltura/Data-Analyst---Reporting-Analyst-Intern_JR105566) | Rome, Italy +3 | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 | 2026-12-24 (1d) | Evolv Technologies | [Applied Scientist Intern, CV & Sensor Fusion](https://go.vansh.nyc/298?s=y) | Waltham, MA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-24 (1d) | Evolve Technology | [Applied Scientist Intern, CV and Sensor Fusion](https://go.vansh.nyc/28Q?s=y) | Waltham, MA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
+| 2026-12-24 (1d) | Faith Technologies | [Digital Analyst Intern](https://go.vansh.nyc/29e?s=y) | Menasha, WI | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 | 2026-12-24 (1d) | Gerresheimer | [Werkstudent Backend-Entwicklung - m/w/d - Digital Manufacturing & IIoT](https://jobs.smartrecruiters.com/Gerresheimer/744000168724494-werkstudent-backend-entwicklung-m-w-d-digital-manufacturing-iiot?oga=true) | Pfreimd, Germany | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/INTL |
 | 2026-12-24 (1d) | Haufe Group | [Werkstudent:in - d/m/w - Storytelling & AI Content](https://jobs.smartrecruiters.com/HaufeGroup/744000168792229-werkstudent-in-d-m-w-storytelling-ai-content?oga=true) | Freiburg, Germany | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
 | 2026-12-24 (1d) | ING | [Internship Model Validation - Agentic AI & Data Science Research](https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/CDR-Amsterdam---Cedar/Internship-Model-Validation--Agentic-AI---Data-Science-Research_REQ-10126686) | Amsterdam, The Netherlands | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/AI |
@@ -344,7 +345,6 @@ _+596 older listings not shown (raise `README_MAX_ROWS` to include them)._
 | 2026-12-22 (3d) | Motorola Solutions | [Front End Software Engineer - Intern Placement 12 Months - Summer 27](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544) | Glasgow, United Kingdom | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/INTL |
 | 2026-12-22 (3d) | NCR | [Software Engineer Intern](https://ncr.wd1.myworkdayjobs.com/en-US/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242) | Bath, United Kingdom | 🇪🇺 EU/UK | ❔ EU/UK right to work | — | speedy/INTL |
 | 2026-12-22 (3d) | NetApp | [AI Intern](https://go.vansh.nyc/28i?s=y) | San Jose, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
-| 2026-12-22 (3d) | Neurocrine Biosciences | [Clinical Solutions Data Engineering Intern](https://go.vansh.nyc/28t?s=y) | San Diego, CA | 🇺🇸 US | ❔ US F-1/CPT likely | — | vansh |
 
 _+3659 older listings not shown (raise `README_MAX_ROWS` to include them)._
 
